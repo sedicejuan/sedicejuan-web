@@ -15,6 +15,12 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://sedicejuan.com/">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Person","@id":"https://sedicejuan.com/#juan","name":"Juan Segundo Giudice","jobTitle":"Psicoanalista","description":"Psicoanalista de orientación lacaniana. Licenciado en Psicología (M.P. 2811, Entre Ríos). Atención presencial en Paraná y online para hispanohablantes de cualquier país.","url":"https://sedicejuan.com/","image":"https://sedicejuan.com/foto.jpg","email":"juansegundogiudice@gmail.com","telephone":"+5493435007690","knowsLanguage":"es","knowsAbout":["Psicoanálisis","Psicoanálisis de orientación lacaniana","Psicología"],"hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Matrícula profesional","name":"Licenciado en Psicología, M.P. 2811 (Entre Ríos)"},"alumniOf":{"@type":"EducationalOrganization","name":"Instituto Clínico de Buenos Aires (ICdeBA)"},"address":{"@type":"PostalAddress","addressLocality":"Paraná","addressRegion":"Entre Ríos","addressCountry":"AR"},"sameAs":["https://www.instagram.com/sedicejuan/"]},
+{"@type":"ProfessionalService","@id":"https://sedicejuan.com/#consultorio","name":"Juan Segundo Giudice — Psicoanalista","url":"https://sedicejuan.com/","image":"https://sedicejuan.com/preview.jpg","telephone":"+5493435007690","email":"juansegundogiudice@gmail.com","founder":{"@id":"https://sedicejuan.com/#juan"},"address":{"@type":"PostalAddress","addressLocality":"Paraná","addressRegion":"Entre Ríos","addressCountry":"AR"},"areaServed":[{"@type":"City","name":"Paraná, Entre Ríos"},{"@type":"Place","name":"Online, para hispanohablantes en todo el mundo"}],"availableLanguage":"es","serviceType":["Consultas psicoanalíticas presenciales","Consultas psicoanalíticas online por llamada o videollamada"]}
+]}
+</script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,7 +123,8 @@ p{margin:0 0 18px;max-width:62ch}
 .faq p{margin:0}
 .faq .resp{display:grid;gap:14px;border:0;padding:0;grid-template-columns:minmax(0,1fr)}
 .catalogo{list-style:none;margin:4px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
-.catalogo li{font-style:italic;font-size:19px;line-height:1.4;padding:10px 0;border-top:1px solid rgba(251,241,230,.25)}
+.catalogo li{font-size:17px;line-height:1.45;padding:9px 0 9px 18px;position:relative;border-top:1px solid rgba(251,241,230,.2)}
+.catalogo li::before{content:"";position:absolute;left:0;top:19px;width:7px;height:1.5px;background:currentColor;opacity:.6}
 .catalogo li:last-child{grid-column:1/-1}
 @media(max-width:600px){.catalogo{grid-template-columns:minmax(0,1fr)}}
 .faq .eco{font-style:italic;font-size:19px;line-height:1.5;padding-left:18px;border-left:2px solid var(--tinta)}
